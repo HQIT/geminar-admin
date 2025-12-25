@@ -129,5 +129,5 @@ LOGGING = {
     },
 }
 
-CSRF_TRUSTED_ORIGINS = config('CSRF_TRUSTED_ORIGINS', default='').split(',')
+CSRF_TRUSTED_ORIGINS = [x for x in config('CSRF_TRUSTED_ORIGINS', default='').split(',') if x]
 
